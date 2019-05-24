@@ -1,0 +1,5 @@
+- Continued discussion of bioinformatics "best practices"
+    - Create a github repo at nih-byob/bioinformatics-best-practices
+    - Provide a template for people to follow
+    - Interested users can create a markdown document in the repo with their own suggestions, following the template
+    - Afterwards we can discuss some of the other suggestions that people make
